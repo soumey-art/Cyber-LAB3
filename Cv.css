@@ -1,0 +1,16 @@
+table {
+    width: 200px;
+    border-collapse: collapse;
+}
+td {
+    vertical-align: top;
+    padding: 5px;
+    }
+.name {
+    font-size: 24px;
+    font-weight: bold;
+    }
+a {
+    color: blue;
+    text-decoration: none;
+}

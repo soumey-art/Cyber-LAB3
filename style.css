@@ -1,0 +1,15 @@
+.room{
+  display: flex;
+ justify-content:end;
+ margin-right: 20px;
+ margin-top: 15px;
+ padding-top: 4px;
+}
+.container{ 
+  padding: 11px 15px ;
+}
+*{
+  margin: 0;
+  padding : 0 ;
+  box-sizing:  border-box;
+} 

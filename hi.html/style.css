@@ -1,0 +1,72 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ed8c90, #f3a3a6);
+    font-family: Arial, sans-serif;
+}
+
+/* Card */
+.card {
+    background-color: white;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Name label */
+.name {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 11px;
+}
+
+/* Input text */
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Submit button */
+input[type="submit"] {
+    background-color: #ff4d6d;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* Paragraph spacing */
+p {
+    margin-bottom: 15px;
+}
+.box {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #ff4d6d;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none;
+}
+
+#nextBtn {
+    background-color: #ff4d6d;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}

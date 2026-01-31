@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">    
+    <script src="script.js"></script>
+</head>
+<body>
+    <p id="demo"></p>
+    
+    <button onclick="sayHello()">Click Me!</button>
+    <script>
+        let x = 33;
+        let y = 7;
+        let z = x + y;
+        console.log(z);
+        document.getElementById("demo").innerHTML = z;
+    </script>
+    <p id="test1"></p>
+
+    <script>
+        const price1 = 5;
+        const price2 = 6;
+        let total = price1 + price2;
+
+        document.getElementById("test1").innerHTML = "The total is: " + total;
+    </script>
+    <p id="hiiii1"></p>
+
+    <script>
+        let a = 10;
+        let b = 30;
+        let c = a+b;
+
+        document.getElementById("hiiii1").innerHTML = "The sum is: " +c;
+    </script>
+    <p id="test3"></p>
+    <script>
+        var d = 15;
+        var f = 25;
+        var e = d+ f;
+        document.getElementById("test3").innerHTML = "The addition is: " + e;
+    </script>
+    <input type="text" id="User1">
+    <button onclick="User1()">Greet</button>
+    <p id="output"></p>
+</body>
+</html>

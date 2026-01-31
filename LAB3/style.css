@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+.box{
+    margin: 0px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    padding-left:20px ;
+    overflow: hidden;
+    background-color: black;
+    display: flex;
+}
+.logo{
+    margin-top: 10px;
+}
+    
+
+.right-side{
+    display: flex ;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 50px;
+    text-decoration: none;
+
+    margin-left: 200px;
+    float: left;
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    text-decoration: none;
+    
+}
+.nav{
+    text-decoration: none;
+}
+nav a:hover{
+    color: black
+}
+.nav:hover::after{
+    content:"";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 2px;
+    background-color: #00c3ff;
+}
+.course{
+    padding: 50px 0;
+    background: #f4f4f4;
+}
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    padding: 20px;
+}
+.course h1{
+    padding: 20px;
+}
+.courses h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+.card{
+    background: rgb(234, 226, 226);
+    border-radius: 35px;
+    overflow: hidden;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+.card h3 {
+    padding: 15px 15px 5px;
+    color: blue;
+}
+
+.card p {
+    padding: 0 15px 20px;
+    color: #555;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+.java{
+    align-items: left;
+    text-align: left;
+}
+.html-card {
+    order: -1; 
+}
+.text{
+    text-align: center;
+}
+.footer{
+    margin: 0px;
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    padding-left:20px ;
+    overflow: hidden;
+    background-color: rgb(203, 199, 199);
+    display: flex;
+}
+.footer-text{
+    margin-left: 600px;
+    color: black;
+    text-align: center;
+}
+/* Tablet */
+@media (max-width: 900px) {
+    .course-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+}
